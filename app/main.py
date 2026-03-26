@@ -5,15 +5,15 @@ import numpy as np
 from fastapi import FastAPI
 from pydantic import BaseModel, conlist
 
+# instantiate app
+app = FastAPI()
+
 # load model
 @app.on_event("startup")
 def load_model():
     # Load classifier
     global model
     model = joblib.load("models/model.joblib")
-
-# instantiate app
-app = FastAPI("Rock vs Mine Prediction")
 
 # define Body Model
 class Item(BaseModel):

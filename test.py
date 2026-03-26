@@ -7,7 +7,7 @@ import pandas as pd
 
 
 # load data
-feautres = pd.read_csv('data/sonar_test_features.csv')
+features = pd.read_csv('data/sonar_test_features.csv')
 labels = pd.read_csv('data/sonar_test_labels.csv')
 
 # prepare data to send

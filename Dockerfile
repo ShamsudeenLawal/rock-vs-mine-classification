@@ -11,7 +11,3 @@ COPY app/ /code/app/
 EXPOSE 5000
 
 RUN fastapi dev /code/app/main.py
-
-
-
-
